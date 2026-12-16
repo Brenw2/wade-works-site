@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Wade Works LLC</title>
   <meta name="description" content="Privacy policy for the Wade Works LLC website. This site collects no personal data and does not use cookies or analytics.">
-  <meta name="theme-color" content="#1B4550">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1D1F" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -14,9 +17,12 @@
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="brand-bar">
-    <div class="wrap">
+    <div class="stage">
       <a class="brand" href="index.html">
-        <img src="assets/logo-lockup-teal.png" width="1280" height="362" alt="Wade Works LLC">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/logo-lockup-light.png">
+          <img src="assets/logo-lockup-teal.png" width="1280" height="362" alt="Wade Works LLC">
+        </picture>
       </a>
     </div>
   </header>
@@ -51,9 +57,9 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="stage">
       <a class="footer-brand" href="index.html">
-        <img src="assets/logo-lockup-cream.png" width="800" height="225" alt="Wade Works LLC">
+        <img src="assets/logo-lockup-light.png" width="1280" height="357" alt="Wade Works LLC">
       </a>
       <p>&copy; 2026 Wade Works LLC &middot; <a href="index.html">Home</a></p>
     </div>

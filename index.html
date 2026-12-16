@@ -4,8 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wade Works LLC</title>
-  <meta name="description" content="Wade Works LLC builds small, useful apps and tools.">
-  <meta name="theme-color" content="#1B4550">
+  <meta name="description" content="Wade Works LLC is a small Indianapolis studio building practical apps.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1D1F" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -14,27 +17,68 @@
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="brand-bar">
-    <div class="wrap">
-      <h1 class="brand">
-        <img src="assets/logo-lockup-teal.png" width="1280" height="362" alt="Wade Works LLC">
-      </h1>
-      <p class="tagline">We build small, useful apps and tools that make everyday life a little easier.</p>
+    <div class="stage">
+      <a class="brand" href="index.html">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/logo-lockup-light.png">
+          <img src="assets/logo-lockup-teal.png" width="1280" height="362" alt="Wade Works LLC">
+        </picture>
+      </a>
     </div>
   </header>
 
   <main id="content">
-    <div class="wrap">
-      <section aria-labelledby="apps-heading">
-        <h2 id="apps-heading">Our apps</h2>
-        <div class="apps">
-          <article>
-            <h3>Price-drop tracker <span class="soon">Coming soon</span></h3>
-            <p>Scans your warehouse-club receipts and alerts you when something you bought drops in price during the price-adjustment window, so you can claim the difference.</p>
-          </article>
+    <section class="hero">
+      <div class="stage hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Indianapolis studio</p>
+          <h1>Practical apps, built for real life.</h1>
+          <p class="lede">Wade Works is a small studio in Indianapolis. We build tools that take one everyday job and make it easier.</p>
         </div>
-      </section>
+        <div class="hero-art" aria-hidden="true">
+          <div class="grid"></div>
+          <div class="blob blob-teal"></div>
+          <div class="blob blob-rust"></div>
+          <div class="mesh"></div>
+        </div>
+      </div>
+    </section>
 
-      <section aria-labelledby="contact-heading">
+    <section class="feature-section" aria-labelledby="app-heading">
+      <div class="stage">
+        <article class="feature">
+          <div class="feature-copy">
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span> In the works</p>
+            <h2 id="app-heading">Price-drop tracker <span class="soon">Coming soon</span></h2>
+            <p>Scans your warehouse-club receipts and alerts you when something you bought drops in price during the price-adjustment window, so you can claim the difference.</p>
+          </div>
+          <div class="phone" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="phone-top">
+                <span class="phone-title">Price check</span>
+                <span class="phone-pill">Window open</span>
+              </div>
+              <svg class="spark" viewBox="0 0 240 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 18h224" stroke="currentColor" stroke-opacity="0.15" stroke-width="1"/>
+                <path d="M8 40h224" stroke="currentColor" stroke-opacity="0.15" stroke-width="1"/>
+                <path d="M8 62h224" stroke="currentColor" stroke-opacity="0.15" stroke-width="1"/>
+                <path d="M12 22 C 48 24, 70 28, 96 36 S 150 58, 228 64" stroke="#B4532A" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="228" cy="64" r="4.5" fill="#B4532A"/>
+              </svg>
+              <ul class="receipt">
+                <li><span>Paper goods</span><span class="chip down">Dropped</span></li>
+                <li><span>Pantry</span><span class="chip">Same</span></li>
+                <li><span>Batteries</span><span class="chip down">Dropped</span></li>
+              </ul>
+              <p class="phone-note">A drop during the adjustment window</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="stage">
         <h2 id="contact-heading">Contact</h2>
         <address>
           <p>Wade Works LLC<br>
@@ -42,14 +86,14 @@
           United States</p>
           <p><a href="mailto:contact@wade-works.com">contact@wade-works.com</a></p>
         </address>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="stage">
       <a class="footer-brand" href="index.html">
-        <img src="assets/logo-lockup-cream.png" width="800" height="225" alt="Wade Works LLC">
+        <img src="assets/logo-lockup-light.png" width="1280" height="357" alt="Wade Works LLC">
       </a>
       <p>&copy; 2026 Wade Works LLC &middot; <a href="privacy.html">Privacy</a></p>
     </div>
