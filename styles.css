@@ -630,3 +630,37 @@ address p { margin: 0 0 0.5rem; }
 
   .hero h1 { font-size: 2.55rem; }
 }
+
+@media (min-width: 701px) {
+  .hero-art { display: none; }
+
+  .hero-layout { grid-template-columns: minmax(0, 1fr); }
+
+  .hero { overflow: hidden; }
+
+  .hero::before,
+  .hero::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: 16rem;
+    height: 16rem;
+    border-radius: 50%;
+    filter: blur(40px);
+    pointer-events: none;
+  }
+
+  .hero::before {
+    top: -7rem;
+    right: -6rem;
+    background: var(--blob-teal);
+  }
+
+  .hero::after {
+    bottom: -8rem;
+    left: -7rem;
+    background: var(--blob-rust);
+  }
+
+  .hero-copy { position: relative; z-index: 1; }
+}
